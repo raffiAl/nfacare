@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#065f46"/>
+      <stop offset="0.6" stop-color="#047857"/>
+      <stop offset="1" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g3)"/>
+  <circle cx="660" cy="110" r="170" fill="#ffffff" opacity="0.07"/>
+  <circle cx="110" cy="370" r="140" fill="#ffffff" opacity="0.07"/>
+  <g transform="translate(560 200)">
+    <!-- dokumen laporan -->
+    <rect x="0" y="0" width="130" height="160" rx="10" fill="#ffffff" opacity="0.95"/>
+    <rect x="18" y="22" width="94" height="10" rx="5" fill="#065f46"/>
+    <rect x="18" y="44" width="70" height="8" rx="4" fill="#34d399"/>
+    <rect x="18" y="62" width="94" height="8" rx="4" fill="#d1d5db"/>
+    <rect x="18" y="80" width="80" height="8" rx="4" fill="#d1d5db"/>
+    <rect x="18" y="98" width="94" height="8" rx="4" fill="#d1d5db"/>
+    <rect x="18" y="122" width="52" height="18" rx="6" fill="#fbbf24"/>
+  </g>
+  <text x="64" y="150" font-family="Arial" font-size="46" font-weight="800" fill="#ffffff">Laporan Transparansi</text>
+  <text x="64" y="196" font-family="Arial" font-size="20" fill="#a7f3d0">Ringkasan kuartalan NFACare</text>
+  <rect x="64" y="228" width="120" height="5" rx="2.5" fill="#6ee7b7"/>
+</svg>
