@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="640" viewBox="0 0 480 640">
+  <rect width="480" height="640" fill="#fffdf7"/>
+  <rect x="24" y="24" width="432" height="592" rx="14" fill="#ffffff" stroke="#d6d3cc" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="240" y="78" text-anchor="middle" font-family="Arial" font-size="22" font-weight="800" fill="#1f2937">BUKTI NOTA (CONTOH)</text>
+  <text x="240" y="102" text-anchor="middle" font-family="Arial" font-size="12" fill="#6b7280">Gambar demo — akan diganti nota asli saat admin mengunggah</text>
+  <line x1="60" y1="126" x2="420" y2="126" stroke="#d1d5db" stroke-width="2"/>
+  <g font-family="Arial" font-size="14" fill="#374151">
+    <text x="70" y="164">Toko Sembako Berkah Jaya</text>
+    <text x="70" y="186" font-size="12" fill="#6b7280">Jl. Melati No. 12, Kota</text>
+    <line x1="60" y1="208" x2="420" y2="208" stroke="#e5e7eb" stroke-width="1"/>
+    <text x="70" y="238">Beras Premium 5 kg</text><text x="410" y="238" text-anchor="end">Rp 72.000</text>
+    <text x="70" y="264">Minyak Goreng 2 L</text><text x="410" y="264" text-anchor="end">Rp 38.000</text>
+    <text x="70" y="290">Gula Pasir 1 kg</text><text x="410" y="290" text-anchor="end">Rp 16.000</text>
+    <text x="70" y="316">Telur 1 kg</text><text x="410" y="316" text-anchor="end">Rp 28.000</text>
+    <text x="70" y="342">Mie Instan 1 dus</text><text x="410" y="342" text-anchor="end">Rp 96.000</text>
+    <line x1="60" y1="366" x2="420" y2="366" stroke="#e5e7eb" stroke-width="1"/>
+    <text x="70" y="396" font-weight="700" font-size="16">TOTAL</text>
+    <text x="410" y="396" text-anchor="end" font-weight="700" font-size="16" fill="#047857">Rp 250.000</text>
+  </g>
+  <line x1="60" y1="428" x2="420" y2="428" stroke="#d1d5db" stroke-width="2" stroke-dasharray="4 4"/>
+  <g font-family="Arial" font-size="12" fill="#6b7280">
+    <text x="70" y="460">Dicatat otomatis oleh sistem NFACare</text>
+    <text x="70" y="480">Bukti asli diunggah admin ke Supabase Storage</text>
+  </g>
+  <rect x="150" y="510" width="180" height="44" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="1.5"/>
+  <text x="240" y="538" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#047857">DEMO NOTA</text>
+</svg>
