@@ -11,7 +11,7 @@ export const siteConfig = {
   // Informasi rekening tujuan donasi
   bank: {
     bankName: "Bank BSI",
-    accountNumber: "7317776588", // TODO: ganti dengan nomor rekening asli
+    accountNumber: "7317776588",
     accountHolder: "Kas NFACare",
   },
 
@@ -21,7 +21,7 @@ export const siteConfig = {
   qrisNote: "Pindai QRIS di atas, lalu transfer tepat sesuai total (termasuk kode unik).",
 
   // Kontak admin (untuk konfirmasi manual via WhatsApp)
-  whatsapp: "6281462315811", // TODO: ganti dengan nomor WhatsApp admin (format 62xxx)
+  whatsapp: "6281462315811",
   telegram: null, // TODO (opsional): isi username channel/komite, mis. "nfacare_id"
 
   // Batas donasi
