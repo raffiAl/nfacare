@@ -40,7 +40,7 @@ const MESSAGES = [
   "Barakallahu fiikum, semoga lancar.", "Sedikit dari rezeki kami.",
   "Semoga kegiatan NFACare makin luas.", null,
   "Untuk paket sembako bulan depan ya.", "Tetap semangat berjuang!",
-  "Amal untuk almarhom bapak.", null, "Semoga cepat tercapai targetnya.",
+  "Amal untuk almarhum bapak.", null, "Semoga cepat tercapai targetnya.",
   "Dari kami sekeluarga.", null, "Ikut mengupayakan kebaikan.",
 ];
 
