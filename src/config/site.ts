@@ -15,9 +15,11 @@ export const siteConfig = {
     accountHolder: "Kas NFACare",
   },
 
-  // QRIS: letakkan file QRIS (PNG/SVG) di /public/qris.png lalu isi "qris.png"
-  // atau isi URL gambar QRIS dari Supabase Storage.
-  qrisImage: "/demo/qris-demo.svg",
+  // QRIS asli merchant "NFA CARE" (Kab. Sukabumi) — vektor SVG hasil regenerasi
+  // dari foto QRIS, payload terverifikasi identik. Catatan: QRIS ini terhubung
+  // ke akun DANA merchant, sehingga donasi via QRIS masuk ke DANA, bukan
+  // mutasi rekening BSI di atas.
+  qrisImage: "/demo/qris.svg",
   qrisNote: "Pindai QRIS di atas, lalu transfer tepat sesuai total (termasuk kode unik).",
 
   // Kontak admin (untuk konfirmasi manual via WhatsApp)
