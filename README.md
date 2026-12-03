@@ -60,7 +60,7 @@ Buka <http://localhost:3000>.
 
 ### Migrasi dari v1 (React + Vite)
 
-1. **Environment Vercel** — tambah `NEXT_PUBLIC_SUPABASE_URL` dan `NEXT_PUBLIC_SUPABASE_ANON_KEY` (nilai sama dengan `VITE_*` lama). Vercel otomatis mendeteksi Next.js; `vercel.json` lama sudah dihapus.
+1. **Environment Vercel** — tambah `NEXT_PUBLIC_SUPABASE_URL` dan `NEXT_PUBLIC_SUPABASE_ANON_KEY` (nilai sama dengan `VITE_*` lama), lalu redeploy. Preset "Vite" yang tersimpan di project Vercel otomatis ditimpa oleh `vercel.json` baru (`framework: nextjs`).
 2. **Migrasi SQL (sekali)** — jalankan `supabase/migrations/002_track_donation.sql` di Supabase SQL Editor untuk mengaktifkan halaman Lacak Donasi.
 3. **Konfigurasi identitas** — edit satu file saja: `src/config/site.ts` (rekening, QRIS, WhatsApp admin, nominal minimal).
 4. Skema database, RLS, Storage, dan Edge Function **tidak perlu diubah**.
